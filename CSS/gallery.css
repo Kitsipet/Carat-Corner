@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, "Roboto", sans-serif;
+}
+
+body{
+    background-color: #b4c8ea;
+    font-family: sans-serif;
+}
+
+.images{
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.images div a{
+    position: relative;
+}
+.images div{
+    width: 95%;
+    position: relative;
+    margin: 0px auto;
+}
+.images img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.gallery {
+    position: relative;
+}
+
+a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none; 
+}
+
+span.center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 20px; 
+    font-weight: bolder;
+    text-shadow: 4px 2px 4px rgb(29, 28, 28);
+}
+
+@media only screen and (min-width:800px){
+    .images div{
+        width: 45%;
+        margin: 0px;
+    }
+    .images{
+        flex-direction: row;
+    }
+}

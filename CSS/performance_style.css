@@ -1,0 +1,139 @@
+body { 
+    background-color: #B4C8EA;
+    font-family: sans-serif;
+    
+}
+
+h2 {
+    margin: 0 100px 0 100px;
+    background-color: #FFDCDB;
+    border-radius: 30px;
+    padding: 15px;
+    font-family: sans-serif;
+    font-weight: 700;
+    text-align: center;
+    color: #7d8ba3;
+    letter-spacing: 20px;
+}
+
+h3 {
+    margin: 25px;
+    background-color: #B4C8EA;
+    border-radius: 30px;
+    padding: 15px;
+    font-family: sans-serif;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    letter-spacing: 5px;
+}
+
+.con {
+    margin: 20px 100px 20px 100px;
+    display: flex;
+    gap: 35px;
+}
+
+.con_1 {
+    background-color: #FFDCDB;
+    width: 550px;
+    height: 550px;
+    border-radius: 30px;
+}
+
+.flex {
+    display: flex;
+    margin: 25px;
+    gap: 30px;
+    margin-left: 30px;
+}
+
+.vid iframe {
+    border-radius: 20px;
+}
+
+.description p {
+    font-size: 11px;
+}
+
+.con_1 button {
+    background-color: #B4C8EA;
+    height: 40px;
+    width: 80px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.4));
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
+.con_1 button:hover {
+    cursor: pointer;
+    color: #FFDCDB;
+    filter: drop-shadow(3px 0 2px rgba(0, 0, 0, 0.4));
+}
+
+.con_1 a {
+    text-decoration: none;
+}
+
+.bottom-container {
+    background-color: #FFDCDB;
+    height: 370px;
+    width: 100%;
+    margin-top: 35px;
+    border-radius: 30px;
+}
+
+.concon {
+    margin: 20px 100px 20px 100px;
+}
+
+.video-container iframe {
+    border-radius: 20px;
+}
+
+.flex1 {
+    margin-left: 30px;
+    display: flex;
+    gap: 30px;
+
+}
+
+.con2 {
+    display: flex;
+    gap: 45px;
+}
+
+.flex1 .description {
+    width: 200px;
+}
+
+.bottom-container button {
+    background-color: #B4C8EA;
+    height: 40px;
+    width: 80px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    filter: drop-shadow(0 3px 2px rgba(0, 0, 0, 0.4));
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
+.bottom-container button:hover {
+    cursor: pointer;
+    color: #FFDCDB;
+    filter: drop-shadow(3px 0 2px rgba(0, 0, 0, 0.4));
+}
+
+.bottom-container a {
+    text-decoration: none;
+}

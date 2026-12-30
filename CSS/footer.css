@@ -1,0 +1,48 @@
+.s{
+    width: 100%;
+    padding: 25px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+footer{
+    margin-top: 50px;
+    background-color: #91a8d0;
+    font-family: sans-serif;
+}
+.follow{
+    text-align: center;
+    padding: 10px;
+}
+.follow h1{
+    text-align: left;
+    padding: 7px;
+}
+.soc{
+    text-align: center;
+    padding: 10px;
+}
+.soc i{
+    text-align: center;
+    font-size: 20px;
+    margin: 0 4px;
+}
+.cont i{
+    margin-right: 5px;
+}
+.cont{
+    display: flex;
+    flex-direction: column;
+}
+.cont div{
+    margin: 8px 0;
+}
+footer h1{
+    font-size: 16px;
+    font-weight: bolder;
+
+}
+footer p{
+    text-align: center;
+    font-size: 14px;
+}

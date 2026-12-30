@@ -1,0 +1,176 @@
+* { margin: 0; padding: 0;}
+        
+body { 
+    background-color: #B4C8EA;
+}
+
+footer p {
+    text-align: center;
+    font-family: sans-serif;
+}
+
+h2 {
+    margin: 0 100px 0 100px;
+    background-color: #FFDCDB;
+    border-radius: 30px;
+    padding: 15px;
+    font-family: sans-serif;
+    font-weight: 700;
+    text-align: center;
+    color: #7d8ba3;
+    letter-spacing: 20px;
+}
+
+.container {
+    margin: 10px 100px 0 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gallery {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.pic {
+    height: 300px;
+    width: 70px;
+    margin: 5px;
+    border-radius: 20px;
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Scoups.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    z-index: 1;
+    transition: width 0.5s;
+}
+
+.pic:nth-child(2) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Jeonghan.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(3) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Joshua.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(4) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Jun.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(5) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Hoshi.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(6) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Wonwoo.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(7) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Woozi.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(8) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_The8.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(9) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Mingyu.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(10) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_DK.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(11) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Seungkwan.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(12) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Vernon.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:nth-child(13) {
+    background: url(https://dbkpop.com/wp-content/uploads/2022/05/seventeen_face_the_sun_teaser_1_Dino.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.pic:hover {
+    cursor: pointer;
+}
+
+.con {
+    display: none;
+    margin-bottom: 100px;
+}
+
+.profile {
+    background-color: #FFDCDB;
+    border-radius: 30px;
+    padding: 5px;
+    font-family: sans-serif;
+    width: 133px;
+    text-align: center;
+}
+
+.profile p {
+    font-weight: 900;
+}
+
+.pro {
+    margin-top: 20px;
+    margin-left: 100px;
+}
+.pro p {
+    font-family: sans-serif;
+    font-size: 16px;
+    display: inline-block;
+}
+
+.facts p {
+    font-family: sans-serif;
+    font-size: 16px;
+    text-align: justify;
+    line-height: 30px;
+}
+
+.fct {
+    margin-top: 20px;
+    margin-left: 100px;
+    background-color: #FFDCDB;
+    border-radius: 30px;
+    padding: 5px;
+    font-family: sans-serif;
+    width: 133px;
+    text-align: center;
+}
+.fct p {
+    font-family: sans-serif;
+    font-size: 16px;
+    display: inline-block;
+}
